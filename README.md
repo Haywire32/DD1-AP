@@ -6,6 +6,7 @@ This mod is for Local play only.
 ### Current goals
 - Defeat a set amount of levels to unlock and beat The Summit
 - Defeat a set amount of challenge levels
+- Defeat a set amount of bosses
 - Collect four eternia shards and beat Crystalline Dimension
 
 ### Current location checks
@@ -15,7 +16,7 @@ This mod is for Local play only.
 
 ### Current items/rewards
 - Level access
-- All 16 heroes are supported. DLC heroes require purchased DLC.
+- All 17 heroes are supported. DLC heroes require purchased DLC.
 - Defenses
 - Hero abilities
 - Experience points
@@ -55,9 +56,11 @@ I'd love feedback on design choices and bugs in the [Dungeon Defenders channel](
 
 
 ### AI disclosure
+I made the mod as a TotalConversion through the open devkit DDDK. AI has helped reverse engineer features that are missing from the DDDK since some of it is outdated. 
+
 I have used ChatGPT/Codex for the APWorld, UnrealScript code, game integration and debugging. Much of the code was written by AI under my direction.
 
-I’ve also done a lot of manual work in the devkit DDDK. The gameplay design, options and balancing are directed by me, with feedback from players. I spend many hours playtesting, tweaking and retesting new features between updates.
+The gameplay design, options and balancing are directed by me, with feedback from players. I spend many hours playtesting, tweaking and retesting new features between updates.
 
-I review the code, but I’m not claiming to be an expert in every part of it. The source is public for anyone to look through. I’m responsible for what I release, helping players and fixing bugs.
+I review the code, and I always make sure that it does not breach copyright infringement or other legal issues. The mod uses the game's native Steam checks for DLC purchases, and I make sure that there is no way to bypass this. The source is public for anyone to look through. I take responsibility for what I release, helping players and fixing bugs.
 

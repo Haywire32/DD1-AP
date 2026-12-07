@@ -60,7 +60,7 @@ I made the mod as a TotalConversion through the open devkit DDDK. AI has helped 
 
 I have used ChatGPT/Codex for the APWorld, UnrealScript code, game integration and debugging. Much of the code was written by AI under my direction.
 
-The gameplay design, options and balancing are directed by me, with feedback from players. I spend many hours playtesting, tweaking and retesting new features between updates.
+The gameplay design, options and balancing are directed by me, with feedback from players. I spend much time on playtesting, tweaking and retesting new features between updates.
 
-I review the code, and I always make sure that it does not breach copyright infringement or other legal issues. The mod uses the game's native Steam checks for DLC purchases, and I make sure that there is no way to bypass this. The source is public for anyone to look through. I take responsibility for what I release, helping players and fixing bugs.
+I review the code. DLC content is gated by Steam ownership checks. The source is public for anyone to look through. I take responsibility for what I release, helping players and fixing bugs.
 

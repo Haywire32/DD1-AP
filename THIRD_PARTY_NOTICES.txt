@@ -1,0 +1,8 @@
+Archipelago
+https://github.com/ArchipelagoMW/Archipelago
+The AP artwork adapts Archipelago's logo. Archipelago material retains its
+original license. See licenses/Archipelago-MIT.txt.
+
+Dungeon Defenders / DDDK
+Game code and assets retain their owners' rights and terms. They are not
+covered by the project's LICENSE.

@@ -12,4 +12,4 @@ See [Python build](docs/PYTHON-BUILD.md), [game build](game/PATCHING.md),
 and [client behavior](docs/SECURITY.md).
 
 Game dependencies require DD1 and a compatible DDDK. They are not included
-in this source ZIP. No project-wide reuse license has been selected.
+in this source ZIP. See LICENSE and THIRD_PARTY_NOTICES.txt.

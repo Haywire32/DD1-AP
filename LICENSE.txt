@@ -1,0 +1,3 @@
+APLogo* artwork is based on the Archipelago logo (MIT).
+See ../../licenses/Archipelago-MIT.txt.
+Project-specific changes are covered by ../../LICENSE.
